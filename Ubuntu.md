@@ -22,11 +22,11 @@
 > TELNET `sudo apt purge telnet`
 5. Changing Passwords and Policies (REBOOT AFTER)
 > Expiration
-> Enter file: `sudo nano /etc/login.defs`
-> > Find `PASS_MIN_DAYS` and change it to `7`
-> > Find `PASS_MAX_DAYS` and change it to `90`
-> > Find `PASS_WARN_AGE` and change it to `14`
-> Enter file: `sudo nano /etc/pam.d/common-password`
+> * Enter file: `sudo nano /etc/login.defs`
+> > * Find `PASS_MIN_DAYS` and change it to `7`
+> > * Find `PASS_MAX_DAYS` and change it to `90`
+> > * Find `PASS_WARN_AGE` and change it to `14`
+> * Enter file: `sudo nano /etc/pam.d/common-password`
 > > * Add `minlen=8` and `remember=5` to the end of the line that has `pam_unix.so` in it.
 > > * I haven't tried [THIS LINK](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/chap-hardening_your_system_with_tools_and_services) but it might have useful info.
 > Change a users' password: `sudo passwd [username]`
