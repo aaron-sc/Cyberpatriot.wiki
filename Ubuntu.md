@@ -37,7 +37,7 @@
 
 ## GUI
 1. Users
-> In settings go to users and unlock it to make changes then delete, add, or change users based on the README.
-> In settings go to updates and make sure it updates daily
-> Secure Firefox (just like Windows)
+> * In settings go to users and unlock it to make changes then delete, add, or change users based on the README.
+> * In settings go to updates and make sure it updates daily
+> * Secure Firefox (just like Windows)
 
