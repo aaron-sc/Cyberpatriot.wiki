@@ -36,8 +36,9 @@
 8. To see all processes running: `ps -ef` --> to search for a specific word or phrase in this command `ps -ef | grep [word or phrase]`
 
 ## GUI
-1. Users
+1. Settings
 > * In settings go to users and unlock it to make changes then delete, add, or change users based on the README.
 > * In settings go to updates and make sure it updates daily
+2. Other
 > * Secure Firefox (just like Windows)
 
