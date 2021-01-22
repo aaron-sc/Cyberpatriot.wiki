@@ -1,7 +1,7 @@
 # Ubuntu Cheat Sheet
 
 ## Forensics Questions
-1. Googling is nice
+1. Googling is nice but if you can't figure it out I can do them.
 
 ## Terminal Commands (Control + Shift + T)
 * HELPFUL TIP: When entering a file, use 'Control + W' and type to search for what you are looking for. If it's not what you're looking for, use 'Control + W' again without typing again to go to the next match of the search.
@@ -31,12 +31,13 @@
 > > * I haven't tried [THIS LINK](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/security_guide/chap-hardening_your_system_with_tools_and_services) but it might have useful info.
 > Change a users' password: `sudo passwd [username]`
 > Change root password: `sudo passwd`
-6: [THIS LINK](https://drive.google.com/drive/folders/1bN8HY3F9xt2pASdjHNsCF36srM7laXOb?usp=sharing) has a slideshow and a LARGE table of linux commands
-
+6. [THIS LINK](https://drive.google.com/drive/folders/1bN8HY3F9xt2pASdjHNsCF36srM7laXOb?usp=sharing) has a slideshow and a LARGE table of linux commands
+7. To search for a specific file extension and delete it `sudo find . -type f -iname \*.(file extension) -delete`
+8. To see all processes running: `ps -ef` --> to search for a specific word or phrase in this command `ps -ef | grep [word or phrase]`
 
 ## GUI
 1. Users
 > In settings go to users and unlock it to make changes then delete, add, or change users based on the README.
 > In settings go to updates and make sure it updates daily
-
+> Secure Firefox (just like Windows)
 
